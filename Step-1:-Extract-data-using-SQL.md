@@ -1,6 +1,4 @@
-# Explore Weather Trends | Step-By-Step Process
-
-### Step 1: Extract data using SQL
+# Step 1: Extract data using SQL
 - Extract the city data of Singapore.
 ```
 SELECT * 
