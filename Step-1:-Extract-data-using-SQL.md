@@ -1,4 +1,3 @@
-# Step 1: Extract data using SQL
 - Extract the city data of Singapore.
 ```
 SELECT * 
